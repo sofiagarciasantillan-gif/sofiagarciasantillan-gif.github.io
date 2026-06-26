@@ -1,0 +1,54 @@
+body { 
+  font-family: "Roboto Condensed", sans-serif;
+  max-width: 800px; 
+  margin: 40px auto; 
+  padding: 20px; 
+  color:rgb(2, 31, 106);
+} 
+
+h1 { 
+  font-family: "Archivo Black", sans-serif;
+  font-weight: 200px;
+  font-style: normal;
+  text-align: center; 
+  color: rgb(25, 8, 80)
+} 
+
+.pregunta { 
+  margin-top: 5%; 
+} 
+
+button { 
+  margin-top: 10px; 
+  border-width: 2px;
+  border-color: rgb(16, 16, 75);
+  padding: 5px 10px; 
+  color: rgb(20, 12, 72);
+  background-color:rgb(137, 172, 222);
+} 
+
+#bienvenida { 
+  margin-top: 20px; 
+  font-size: 20px; 
+  font-weight: bold; 
+} 
+
+#mensajeFinal { 
+  margin-top: 10px; 
+  font-size: 18px; 
+  color: rgb(15, 15, 79)
+  display: none; 
+  font-family: "Handlee", cursive;
+}
+
+* {
+  background-color: rgb(205, 227, 235);
+}
+
+#aclaracion {
+  color:rgb(23, 23, 78);
+  font-family: "Handlee", cursive;
+  font-size: 13px;
+}
+
+

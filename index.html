@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Black+Ops+One&family=Dancing+Script:wght@400..700&family=Handlee&family=Oswald:wght@200..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Black+Ops+One&family=Handlee&family=Oswald:wght@200..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Black+Ops+One&family=Handlee&family=Oswald:wght@200..700&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cuestionario Personal</title>
+  <link href="style.css" rel="stylesheet">
+</head>
+<body>
+
+    <h1>Cuestionario Personal</h1>
+<p id="aclaracion"> Respondiendo las siguientes preguntas me ayudará a conocerte mejor :]</p>
+    <label for="nombre" id="boton-2">Escribí tu nombre:</label>
+    <input type="text" id="nombre">
+
+    <button onclick="mostrarNombre()">Enviar</button>
+
+    <p id="bienvenida"></p>
+
+    <form>
+
+        <div class="pregunta">
+            <p><strong>¿Qué hacés en tu tiempo libre?</strong></p>
+
+            <input type="radio" name="tiempoLibre">
+            Aprovecho a adelantar trabajos<br>
+
+            <input type="radio" name="tiempoLibre">
+            Prefiero descansar<br>
+
+            <input type="radio" name="tiempoLibre">
+            Dedico tiempo a algún hobby que me guste
+        </div>
+        <hr>
+        <div class="pregunta">
+            <p><strong>¿Te gusta viajar?</strong></p>
+
+            <input type="radio" name="viajar">
+            Sí, disfruto el cambio de aire<br>
+
+            <input type="radio" name="viajar">
+            No, no me gustan las alturas<br>
+
+            <input type="radio" name="viajar">
+            Me da igual
+        </div>
+        <hr>
+        <div class="pregunta">
+            <p><strong>¿Tenés mascotas?</strong></p>
+
+            <input type="radio" name="mascotas">
+            Sí, me encantan los animales<br>
+
+            <input type="radio" name="mascotas">
+            No, no me llevo muy bien con ellos<br>
+
+            <input type="radio" name="mascotas">
+            Es una idea que tengo a futuro
+        </div>
+        <hr>
+        <div class="pregunta">
+            <p><strong>¿Qué género de películas te gusta?</strong></p>
+
+            <input type="radio" name="peliculas">
+            Romance<br>
+
+            <input type="radio" name="peliculas">
+            Terror<br>
+
+            <input type="radio" name="peliculas">
+            Comedia
+        </div>
+
+        <button type="button" onclick="mostrarMensaje()">
+            Enviar respuestas
+        </button>
+
+    </form>
+
+    <p id="mensajeFinal" style="display:none;">
+
+        Gracias por tus respuestas, que tengas un lindo día :D</p>
+
+    <script>
+        function mostrarNombre() {
+            let nombre = document.getElementById("nombre").value;
+
+            document.getElementById("bienvenida").innerHTML =
+                "Bienvenido/a, " + nombre;
+        }
+
+        function mostrarMensaje() {
+            document.getElementById("mensajeFinal").style.display = "block";
+        }
+    </script>
+
+</body>
+</html>
